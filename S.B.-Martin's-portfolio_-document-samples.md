@@ -1,5 +1,10 @@
 # Overview
 
+# Table of Contents
+1. [Prerequisites](#Prerequisite)
+2. [Getting started](#Getting-started)
+3. [Command functions](#Command-functions)
+4. [Sample page](#Sample-page) 
 Using Google Slides can provide the user with the ability to create poster projects. 
 
 ## Prerequisites
@@ -14,6 +19,7 @@ Using Google Slides can provide the user with the ability to create poster proje
 4. Hover your cursor over the blank slide and right click to change background color. 
 5. Hover your cursor or right click over the slide to paste text or images. 
 
+### Command functions
 
 | Command | Action | 
   --- | --- 
