@@ -1,6 +1,6 @@
 # Overview
 
-Using Google Slides can provide the user with the ability to create presentations or poster projects. 
+Using Google Slides can provide the user with the ability to create poster projects. 
 
 ## Prerequisites
 1. Create a Google account or sign into your existing Google account. 
