@@ -24,6 +24,5 @@ Using Google Slides can provide the user with the ability to create poster proje
 
 ### Sample page
 
-<img width="1209" alt="Screen Shot 2022-10-12 at 8 28 04 AM" src="https://user-images.githubusercontent.com/115511194/195216783-dedbd7f8-6951-482b-901f-941b1f60601b.png">
 
 ![image](https://github.com/sarbeck86/sbmartindocumentation-/blob/main/Screen%20Shot%202022-10-12%20at%208.28.04%20AM.png)
