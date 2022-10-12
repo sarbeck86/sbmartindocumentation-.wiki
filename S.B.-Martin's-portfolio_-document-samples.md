@@ -1,11 +1,14 @@
 # Overview
 
+Using Google Slides can provide the user with the ability to create poster projects. 
+
+
 # Table of Contents
 1. [Prerequisites](#Prerequisite)
 2. [Getting started](#Getting-started)
 3. [Command functions](#Command-functions)
 4. [Sample page](#Sample-page) 
-Using Google Slides can provide the user with the ability to create poster projects. 
+
 
 ## Prerequisites
 1. Create a Google account or sign into your existing Google account. 
