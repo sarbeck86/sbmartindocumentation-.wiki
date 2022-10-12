@@ -11,7 +11,17 @@ Using Google Slides can provide the user with the ability to create presentation
 1. On the left-hand side of your Google drive, select 'new'. 
 2. Choose the program 'Google Slides', and click once. 
 3. This will open a new slides presentation. 
+4. Hover your cursor over the blank slide and right click to change background color. 
+5. Hover your cursor or right click over the slide to paste text or images. 
+
+
+| Command | Action | 
+  --- | --- 
+| Insert-text box | Choose what style of text box you need for your presenation| 
+| Insert- image | Upload an image or search the web to add an image to your poster| 
+| Edit- undo | Undo any errors or mistakes made |
+| File-download | Download the poster to your file of choice (.jpg,.pdf,etc) |
+
+### Sample page
+
 <img width="1209" alt="Screen Shot 2022-10-12 at 8 28 04 AM" src="https://user-images.githubusercontent.com/115511194/195216783-dedbd7f8-6951-482b-901f-941b1f60601b.png">
-
-
-
